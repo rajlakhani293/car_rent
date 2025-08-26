@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "989192705651",
+    "project_id": "carrent-app-raj",
+    "storage_bucket": "carrent-app-raj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989192705651:android:afab2cbc307109d3d0fc06",
+        "android_client_info": {
+          "package_name": "com.example.car_rent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuBkAEUcH5ASN1G9-DJfqexH7JFmqzHcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989192705651:android:626997d01b366989d0fc06",
+        "android_client_info": {
+          "package_name": "com.example.car_rent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuBkAEUcH5ASN1G9-DJfqexH7JFmqzHcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
